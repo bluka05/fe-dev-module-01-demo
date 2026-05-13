@@ -1,0 +1,93 @@
+/* Global styles*/
+body{
+    font-family: Arial, sans-serif;
+
+    /* line-height: adjust space between lines*/
+    line-height:1.5;
+
+
+    /* color property defines the color for font on page*/
+    color: #333;
+
+    background-color: #f4f4f4;
+
+    /* color property defines the color f
+    or font on page*/
+    margin:0;
+    padding:0;
+
+    font-size: 100%;
+}
+
+a{
+    text-decoration: none;
+    color: #0077cc;
+}
+a:hover{
+    text-decoration: underline;
+    color: #0000FF; 
+}
+
+header{
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0em;
+    border: 2px solid red;
+}
+
+header h1{
+    margin: 0;
+}
+
+nav{
+    background-color: #333;
+    padding: 0.5rem 0;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+nav li {
+    display: inline;
+    margin: 0 1rem;
+}
+nav a{
+    color: #fff;
+}
+nav a:hover{
+    color: #f633cc;
+}
+
+.main-content{
+    margin: 2rem auto;
+    width:80%
+}
+
+.main-content p{
+    text-indent: 1rem;
+}
+
+#attractions{
+    background-color: #40a1de;
+
+    padding: 1.25rem;
+    border: solid #152424;
+    margin-bottom: 1.25rem;
+}
+
+#attractions h2{
+    color: #333;
+    border-bottom: 2px solid black;
+    padding-bottom: 0.625rem;
+}
+
+footer{
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
